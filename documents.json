@@ -1411,6 +1411,18 @@
         "lang": "en"
     },
     {
+        "title": "Defense of Japan 2026",
+        "organization": "MOD",
+        "date": "2026-01-01",
+        "categories": [
+            "defense_white_paper"
+        ],
+        "description": "",
+        "url": "https://www.mod.go.jp/j/press/wp/wp2026/pdf/DOJ2026_EN_Reference.pdf",
+        "status": "vigente",
+        "lang": "en"
+    },
+    {
         "title": "Diplomatic Bluebook 2025",
         "organization": "MOFA",
         "date": "2025-01-01",
